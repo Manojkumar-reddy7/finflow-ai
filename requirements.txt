@@ -1,0 +1,11 @@
+# Exact versions that the tests were run with, so every installation behaves the same.
+streamlit==1.69.0
+pandas==3.1.2
+python-dotenv==1.2.5
+google-genai==3.12.0
+pymupdf==2.3
+openpyxl==3.1.5
+plotly==7.3.0
+python-calamine==0.11.0
+psycopg[binary]==3.3.11
+pydantic==2.14.4

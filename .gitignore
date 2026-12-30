@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Personal editor settings
+.vscode/
+.idea/
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Real documents and downloaded reports. Only the fictional samples belong in the repository.
+*.pdf
+*.xlsx
+*.xls
+*.csv
+!sample_data/**/sample_*
+
+# Generated output (keep the folder itself)
+outputs/*
+!outputs/.gitkeep

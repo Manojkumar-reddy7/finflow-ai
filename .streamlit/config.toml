@@ -1,0 +1,25 @@
+# FinFlow AI theme: navy, blue and white.
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#F6F8FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F1E3D"
+borderColor = "#D9E1EE"
+baseRadius = "8px"
+headingFontSizes = ["2rem", "1.5rem", "1.25rem"]
+
+[theme.sidebar]
+backgroundColor = "#0B1B3A"
+secondaryBackgroundColor = "#1B315C"
+textColor = "#E6ECF8"
+borderColor = "#1B315C"
+
+[client]
+# Unexpected errors must not show code or data in the browser. They are in the terminal.
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[server]
+# In MB. Keep in step with MAX_FILE_SIZE_MB in modules/file_validation.py.
+maxUploadSize = 10
